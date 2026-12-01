@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="image.png" alt="Logo" class="logo">
+            <h1 class="title">Formulario</h1>
+            <p class="contacto">
+                Por favor, complete el formulario 
+                a continuación para comunicarse con
+                nosotros.
+            </p>
+
+            <form class="formulario">
+                <div class="const-form">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre" required>
+                </div>
+
+                <div class="const-form">
+                    <label for="Apellido">Apellido:</label>
+                    <input type="text" id="Apellido" name="Apellido" placeholder="Ingrese su apellido" required>
+                </div>
+
+                <div class="const-form">
+                    <label for="correo">Correo:</label>
+                    <input type="email" id="correo" name="correo" placeholder="domingoporte@gmail.com" required>
+                </div>
+
+                <div class="const-form">
+                    <label for="telefono">Telefono:</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="849-436-3476" required>
+                </div>
+
+                <div class="const-form span-all">
+                    <label>Mensaje:</label>
+                    <textarea></textarea>
+                </div>
+
+                <label class="form-terms span-all">
+                    <input type="checkbox">
+                    <P>
+                        Al contactarnos, usted acepta nuestros
+                        <a href="#">Términos y Condiciones</a>
+                    </P>
+                </label>
+
+                <button class="btn span-all">Enviar</button>
+            </form>
+        </div>        
+    </div>
+</body>
+</html>
