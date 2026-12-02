@@ -19,6 +19,7 @@ body {
     padding: 30px;
     padding-top: 15px;
     width: min(100%, 550px);
+    margin: 50px;
 }
 
 .logo {
@@ -53,4 +54,31 @@ body {
 
 .span-all {
     grid-column: 1 / -1;
+}
+
+.const-form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.const-form :is(textarea, input) {
+    padding: 14px 12px;
+    border-radius: 10px;
+    font-size: 16px;
+    background-color: transparent;
+    border: 1px solid #d1d1d1;
+    outline: 0;
+    caret-color: rgb(5, 5, 189);
+}
+
+.const-form textarea {
+    resize: none;
+    min-height: 100px;
+    scrollbar-width: thin;
+}
+
+.formulario :is(input,textarea, button, a):focus {
+    border-color: #217a56;
+    outline-color: #217a56;
 }
