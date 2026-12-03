@@ -82,3 +82,48 @@ body {
     border-color: #217a56;
     outline-color: #217a56;
 }
+
+.form-terms {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.form-terms a {
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.form-terms a:hover {
+    text-decoration: underline;
+    color: #217a56;
+}
+
+.checkbox {
+    width: 25px;
+    height: 16px;
+    accent-color: #217a56;
+}
+
+.btn {
+    font-size: 18px;
+    border-radius: 8px;
+    font-weight: 500;
+    padding-block: 12px;
+    color: #fff;
+    background-color: #217a56;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #1b5c43;
+}
+
+@media (width <= 500px) {
+    .formulario {
+        grid-template-columns: 1fr;
+    }
+    .container {
+        border-radius: 0;
+    }
+}
